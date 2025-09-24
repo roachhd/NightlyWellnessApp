@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en" data-color-scheme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nighttime Wellness - Your Bedtime Companion</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <div class="header-content">
+                <h1 class="app-title">
+                    <span class="moon-icon">🌙</span>
+                    Nighttime Wellness
+                    <span class="star-icon">✨</span>
+                </h1>
+                <p class="app-subtitle">Your gentle companion for peaceful evenings</p>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="content-grid">
+                <!-- Calming Quote Section -->
+                <section class="wellness-card quote-section">
+                    <div class="card-header">
+                        <h2 class="section-title">Tonight's Wisdom</h2>
+                        <span class="section-icon">💫</span>
+                    </div>
+                    <div class="card-content">
+                        <blockquote id="daily-quote" class="quote-text">
+                            "Sleep is the best meditation." - Dalai Lama
+                        </blockquote>
+                    </div>
+                </section>
+
+                <!-- Journal Prompt Section -->
+                <section class="wellness-card journal-section">
+                    <div class="card-header">
+                        <h2 class="section-title">Evening Reflection</h2>
+                        <span class="section-icon">📝</span>
+                    </div>
+                    <div class="card-content">
+                        <p id="journal-prompt" class="prompt-text">
+                            What moment from today brought you the most genuine joy, and how can you create more moments like this?
+                        </p>
+                        <div class="journal-input-container">
+                            <textarea 
+                                id="journal-input" 
+                                class="form-control journal-textarea" 
+                                placeholder="Let your thoughts flow here..."
+                                rows="4">
+                            </textarea>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Wellness Tip Section -->
+                <section class="wellness-card tip-section">
+                    <div class="card-header">
+                        <h2 class="section-title">Sleep & Wellness</h2>
+                        <span class="section-icon">🌿</span>
+                    </div>
+                    <div class="card-content">
+                        <p id="wellness-tip" class="tip-text">
+                            Keep your bedroom temperature between 60-67°F (15-19°C) for optimal sleep. Your body naturally drops in temperature as you fall asleep, and a cool room supports this process.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- Mind Clearing Technique Section -->
+                <section class="wellness-card technique-section">
+                    <div class="card-header">
+                        <h2 class="section-title">Clear Your Mind</h2>
+                        <span class="section-icon">🧘</span>
+                    </div>
+                    <div class="card-content">
+                        <p id="mind-technique" class="technique-text">
+                            The 5-4-3-2-1 Grounding Technique: Notice 5 things you can see, 4 you can touch, 3 you can hear, 2 you can smell, and 1 you can taste. This brings you into the present moment.
+                        </p>
+                        <div class="technique-timer hidden" id="technique-timer">
+                            <div class="timer-display">
+                                <span id="timer-minutes">05</span>:<span id="timer-seconds">00</span>
+                            </div>
+                            <div class="timer-controls">
+                                <button id="start-timer" class="btn btn--secondary btn--sm">Start</button>
+                                <button id="pause-timer" class="btn btn--secondary btn--sm hidden">Pause</button>
+                                <button id="reset-timer" class="btn btn--outline btn--sm">Reset</button>
+                            </div>
+                        </div>
+                        <button id="show-timer" class="btn btn--outline btn--sm timer-toggle">
+                            Add Timer
+                        </button>
+                    </div>
+                </section>
+
+                <!-- Bedtime Routine Section -->
+                <section class="wellness-card routine-section full-width">
+                    <div class="card-header">
+                        <h2 class="section-title">Your Bedtime Routine</h2>
+                        <span class="section-icon">🌟</span>
+                    </div>
+                    <div class="card-content">
+                        <p class="routine-description">Based on your wellness practices and photography lifestyle</p>
+                        <div class="routine-steps">
+                            <div class="routine-step">
+                                <span class="step-emoji">📱</span>
+                                <span class="step-text">Set devices to 'Do Not Disturb' and place them away from bed</span>
+                            </div>
+                            <div class="routine-step">
+                                <span class="step-emoji">💧</span>
+                                <span class="step-text">Have a glass of water nearby for the night</span>
+                            </div>
+                            <div class="routine-step">
+                                <span class="step-emoji">🌙</span>
+                                <span class="step-text">Practice tonight's mind-clearing technique for 5-10 minutes</span>
+                            </div>
+                            <div class="routine-step">
+                                <span class="step-emoji">📝</span>
+                                <span class="step-text">Complete your evening journal prompt</span>
+                            </div>
+                            <div class="routine-step">
+                                <span class="step-emoji">🙏</span>
+                                <span class="step-text">Spend a few moments in gratitude or reflection</span>
+                            </div>
+                            <div class="routine-step">
+                                <span class="step-emoji">🌟</span>
+                                <span class="step-text">Set a gentle intention for tomorrow's photography or personal goals</span>
+                            </div>
+                            <div class="routine-step">
+                                <span class="step-emoji">😴</span>
+                                <span class="step-text">Get comfortable in bed and read tonight's calming quote</span>
+                            </div>
+                            <div class="routine-step">
+                                <span class="step-emoji">🌬️</span>
+                                <span class="step-text">Take three deep breaths, releasing the day's energy</span>
+                            </div>
+                            <div class="routine-step">
+                                <span class="step-emoji">✨</span>
+                                <span class="step-text">Allow yourself to drift into peaceful sleep</span>
+                            </div>
+                        </div>
+                        <p class="personal-note">Remember, this routine supports both your creative work and your wellbeing. Rest is essential for capturing life's beautiful moments.</p>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="action-buttons">
+                <button id="refresh-content" class="btn btn--primary">
+                    ✨ New Content
+                </button>
+                <button id="start-routine" class="btn btn--secondary">
+                    🌙 Start Bedtime Routine
+                </button>
+            </div>
+
+            <!-- Good Night Message -->
+            <div class="goodnight-message hidden" id="goodnight-message">
+                <div class="message-content">
+                    <h3>Sweet Dreams 🌙</h3>
+                    <p>May your sleep be peaceful and your dreams be filled with wonder. Tomorrow brings new possibilities.</p>
+                    <button id="close-message" class="btn btn--outline btn--sm">Close</button>
+                </div>
+            </div>
+        </main>
+
+        <footer class="app-footer">
+            <p class="footer-text">
+                <span class="star-icon">⭐</span>
+                Rest well, dream beautifully
+                <span class="star-icon">⭐</span>
+            </p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
